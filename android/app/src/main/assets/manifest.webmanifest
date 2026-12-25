@@ -1,0 +1,17 @@
+{
+  "name": "WAMR ULTRA",
+  "short_name": "WAMR ULTRA",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#07110d",
+  "theme_color": "#07110d",
+  "description": "Private notification archive",
+  "icons": [
+    {
+      "src": "assets/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
